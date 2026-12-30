@@ -1,0 +1,96 @@
+                                                     QUERY PLAN                                                     
+--------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=270000.00..270000.01 rows=1 width=8) (actual rows=1 loops=1)
+   ->  Function Scan on generate_series i  (cost=0.00..10000.00 rows=1000000 width=4) (actual rows=1000000 loops=1)
+ Planning Time: 0.109 ms
+ Execution Time: 897.442 ms
+(4 rows)
+
+                                                     QUERY PLAN                                                     
+--------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=270000.00..270000.01 rows=1 width=8) (actual rows=1 loops=1)
+   ->  Function Scan on generate_series i  (cost=0.00..10000.00 rows=1000000 width=4) (actual rows=1000000 loops=1)
+ Planning Time: 0.049 ms
+ Execution Time: 827.505 ms
+(4 rows)
+
+                                                     QUERY PLAN                                                     
+--------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=270000.00..270000.01 rows=1 width=8) (actual rows=1 loops=1)
+   ->  Function Scan on generate_series i  (cost=0.00..10000.00 rows=1000000 width=4) (actual rows=1000000 loops=1)
+ Planning Time: 0.127 ms
+ Execution Time: 1234.385 ms
+(4 rows)
+
+                                                 QUERY PLAN                                                 
+------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=12.75..12.76 rows=1 width=8) (actual rows=1 loops=1)
+   ->  Function Scan on fuzzy_mf_generate  (cost=0.25..10.25 rows=1000 width=8) (actual rows=30003 loops=1)
+ Planning Time: 0.043 ms
+ Execution Time: 177.029 ms
+(4 rows)
+
+                                                     QUERY PLAN                                                     
+--------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=270000.00..270000.01 rows=1 width=8) (actual rows=1 loops=1)
+   ->  Function Scan on generate_series i  (cost=0.00..10000.00 rows=1000000 width=4) (actual rows=1000000 loops=1)
+ Planning Time: 0.044 ms
+ Execution Time: 823.304 ms
+(4 rows)
+
+                                                     QUERY PLAN                                                     
+--------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=270000.00..270000.01 rows=1 width=8) (actual rows=1 loops=1)
+   ->  Function Scan on generate_series i  (cost=0.00..10000.00 rows=1000000 width=4) (actual rows=1000000 loops=1)
+ Planning Time: 0.048 ms
+ Execution Time: 907.549 ms
+(4 rows)
+
+                                                     QUERY PLAN                                                     
+--------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=270000.00..270000.01 rows=1 width=8) (actual rows=1 loops=1)
+   ->  Function Scan on generate_series i  (cost=0.00..10000.00 rows=1000000 width=4) (actual rows=1000000 loops=1)
+ Planning Time: 0.272 ms
+ Execution Time: 1384.264 ms
+(4 rows)
+
+                                                 QUERY PLAN                                                 
+------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=12.75..12.76 rows=1 width=8) (actual rows=1 loops=1)
+   ->  Function Scan on fuzzy_mf_generate  (cost=0.25..10.25 rows=1000 width=8) (actual rows=30003 loops=1)
+ Planning Time: 0.046 ms
+ Execution Time: 336.615 ms
+(4 rows)
+
+                                                     QUERY PLAN                                                     
+--------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=270000.00..270000.01 rows=1 width=8) (actual rows=1 loops=1)
+   ->  Function Scan on generate_series i  (cost=0.00..10000.00 rows=1000000 width=4) (actual rows=1000000 loops=1)
+ Planning Time: 0.551 ms
+ Execution Time: 774.822 ms
+(4 rows)
+
+                                                     QUERY PLAN                                                     
+--------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=270000.00..270000.01 rows=1 width=8) (actual rows=1 loops=1)
+   ->  Function Scan on generate_series i  (cost=0.00..10000.00 rows=1000000 width=4) (actual rows=1000000 loops=1)
+ Planning Time: 0.045 ms
+ Execution Time: 1029.149 ms
+(4 rows)
+
+                                                     QUERY PLAN                                                     
+--------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=270000.00..270000.01 rows=1 width=8) (actual rows=1 loops=1)
+   ->  Function Scan on generate_series i  (cost=0.00..10000.00 rows=1000000 width=4) (actual rows=1000000 loops=1)
+ Planning Time: 0.292 ms
+ Execution Time: 1645.620 ms
+(4 rows)
+
+                                                 QUERY PLAN                                                 
+------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=12.75..12.76 rows=1 width=8) (actual rows=1 loops=1)
+   ->  Function Scan on fuzzy_mf_generate  (cost=0.25..10.25 rows=1000 width=8) (actual rows=30003 loops=1)
+ Planning Time: 0.043 ms
+ Execution Time: 204.528 ms
+(4 rows)
+

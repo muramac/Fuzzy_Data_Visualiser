@@ -1,0 +1,2 @@
+\encoding UTF8
+\copy (select term,x,mu from fuzzy_mf_generate('температура',-10,40,0.5) order by term,x) to 'grid.csv' with (format csv, header true)
